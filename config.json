@@ -1,0 +1,8 @@
+{
+    "name": "sysutils-service",
+    "version": "1.0.740",
+    "private": false,
+    "environment": "production",
+    "build_id": 838,
+    "allow_public_access": true
+}
